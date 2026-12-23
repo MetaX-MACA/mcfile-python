@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="mcfile-python",
-    version="0.2.1",
+    version="0.2.3",
     packages=find_packages(exclude=["tests", "tests.*"]),
     install_requires=[],
     author="mx-cnie",
